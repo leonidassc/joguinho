@@ -2,21 +2,25 @@
 
 Jogo 2D feito em Python com Pygame. Colete itens, desvie dos inimigos e tente vencer!
 
+![Tela inicial do Burger Rush](screenshots/menu.png)
+
+![Gameplay do Burger Rush](screenshots/gameplay.png)
+
 ## Objetivo
 
 - Colete 10 itens para vencer.
-- Voce comeca com 3 vidas.
-- Colidir com um inimigo faz perder uma vida. Depois do dano, ha um curto periodo de invulnerabilidade.
+- Você começa com 3 vidas.
+- Colidir com um inimigo faz perder uma vida. Depois do dano, há um curto período de invulnerabilidade.
 - A partida termina quando as vidas acabam.
 
 ## Controles
 
-| Acao | Teclas |
+| Ação | Teclas |
 |---|---|
 | Mover | `W`, `A`, `S`, `D` ou setas |
-| Iniciar | `Enter` ou `Espaco` |
-| Reiniciar apos o fim | `R` |
-| Voltar ao menu apos o fim | `M` |
+| Iniciar | `Enter` ou `Espaço` |
+| Reiniciar após o fim | `R` |
+| Voltar ao menu após o fim | `M` |
 
 ## Requisitos
 
@@ -24,9 +28,9 @@ Jogo 2D feito em Python com Pygame. Colete itens, desvie dos inimigos e tente ve
 - Pygame
 - Pillow
 
-## Executar pelo codigo-fonte
+## Executar pelo código-fonte
 
-No terminal, a partir da pasta do projeto, instale as dependencias:
+No terminal, a partir da pasta do projeto, instale as dependências:
 
 ```powershell
 py -m pip install -r requirements.txt
@@ -38,7 +42,7 @@ Inicie o jogo:
 py main.py
 ```
 
-## Gerar um executavel no Windows
+## Gerar um executável no Windows
 
 Instale o PyInstaller:
 
@@ -52,11 +56,11 @@ Na pasta do projeto, execute:
 py -m PyInstaller --noconfirm --onefile --windowed --name "Burger Rush" --add-data "assets;assets" main.py
 ```
 
-O executavel sera criado em `dist/Burger Rush.exe`. A pasta `build` contem arquivos temporarios da compilacao e pode ser apagada.
+O executável será criado em `dist/Burger Rush.exe`. A pasta `build` contém arquivos temporários da compilação e pode ser apagada.
 
 ## Arquivos principais
 
-- `main.py`: codigo do jogo.
-- `assets/`: imagens, animacoes e sons.
-- `requirements.txt`: dependencias Python.
-- `Burger Rush.spec`: configuracao do PyInstaller.
+- `main.py`: código do jogo.
+- `assets/`: imagens, animações e sons.
+- `requirements.txt`: dependências Python.
+- `Burger Rush.spec`: configuração do PyInstaller.
