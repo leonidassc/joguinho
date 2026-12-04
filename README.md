@@ -2,9 +2,10 @@
 
 Jogo 2D feito em Python com Pygame. Colete itens, desvie dos inimigos e tente vencer!
 
-![Tela inicial do Burger Rush](screenshots/menu.png)
-
-![Gameplay do Burger Rush](screenshots/gameplay.png)
+<p align="center">
+  <img src="screenshots/menu.png" alt="Tela inicial do Burger Rush" width="48%">
+  <img src="screenshots/gameplay.png" alt="Gameplay do Burger Rush" width="48%">
+</p>
 
 ## Objetivo
 
